@@ -84,9 +84,9 @@ def prepare(files, cfg, output):
     start = start.tz_convert("UTC")
     if start != start.floor("h"):
         raise ValueError("start must align to an hour")
-    baseline_end = start + pd.Timedelta(days=cfg["days"]["baseline"])
-    validation_end = baseline_end + pd.Timedelta(days=cfg["days"]["validation"])
-    end = validation_end + pd.Timedelta(days=cfg["days"]["test"])
+    baseline_end = start + pd.Timedelta(cfg["days"]["baseline"], unit="D")
+    validation_end = baseline_end + pd.Timedelta(cfg["days"]["validation"], unit="D")
+    end = validation_end + pd.Timedelta(cfg["days"]["test"], unit="D")
     raw = raw.loc[raw.timestamp.ge(start) & raw.timestamp.lt(end)].copy()
     if raw.empty:
         raise ValueError("No observations in the configured window")

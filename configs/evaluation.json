@@ -1,0 +1,11 @@
+{
+  "magnitudes_percent": [10, 20, 30],
+  "ramp_durations_hours": [12, 24, 48],
+  "seeds": [0, 1, 2, 3, 4],
+  "warmup_hours": 168,
+  "drift_directions": {
+    "rb_utilization": "increase",
+    "cqi_rank1": "decrease",
+    "dl_data_volume": "decrease"
+  }
+}

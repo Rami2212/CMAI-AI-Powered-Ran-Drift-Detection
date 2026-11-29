@@ -1,0 +1,13 @@
+{
+  "window_hours": 168,
+  "z_threshold": 2.0,
+  "persistence_hours": 3,
+  "min_history_hours": 24,
+  "kpis": [
+    "rb_utilization",
+    "cqi_rank1",
+    "dl_data_volume",
+    "active_users_dl",
+    "rrc_users"
+  ]
+}
