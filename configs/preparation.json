@@ -1,0 +1,22 @@
+{
+  "timestamp_column": "timestamp",
+  "cell_column": "cell_id",
+  "technology_column": "technology",
+  "technology_value": "4G",
+  "delimiter": ",",
+  "timestamp_format": null,
+  "timezone": "UTC",
+  "start": null,
+  "max_cells": 100,
+  "days": {"baseline": 49, "validation": 14, "test": 21},
+  "min_baseline_coverage": 0.9,
+  "min_samples_per_hour": 4,
+  "forward_fill_hours": 2,
+  "kpis": {
+    "dl_prb_utilization": {"column": "dl_prb_utilization", "aggregation": "mean", "min": 0, "max": 100},
+    "ul_prb_utilization": {"column": "ul_prb_utilization", "aggregation": "mean", "min": 0, "max": 100},
+    "cqi": {"column": "cqi", "aggregation": "mean", "min": 0, "max": 15},
+    "dl_data_volume": {"column": "dl_data_volume", "aggregation": "sum", "min": 0},
+    "active_users": {"column": "active_users", "aggregation": "mean", "min": 0}
+  }
+}
